@@ -37,14 +37,15 @@ Personal portfolio website showcasing my projects, skills, internship experience
 
 ## Projects Featured
 1. **Student Performance Analysis & Risk Management System** (Final Year Project) — Academic decision-support system that analyses student performance data and flags students at academic risk (Python, Flask, SQLite, Scikit-learn, Pandas)
-2. **Annapurna Circuit Tourism Website** — Multi-page tourism site (HTML, CSS, responsive design)
-3. **Mitho Koseli — E-Commerce Platform** — Full e-commerce app with cart, payments, admin panel, normalized MySQL schema (PHP, MySQL, JavaScript)
-4. **To-Do List Web Application** — Django task manager with CRUD, ORM, SQLite, per-user auth
-5. **Weather Mobile Application** — Android app consuming the OpenWeather API (Java, Android Studio, REST API)
-6. **Job Tracker Web Application** — Django app tracking job applications with a Bootstrap dashboard
-7. **Task Management System** — Django app with role-based workflows (Admin / Supervisor / Intern)
-8. **Student Registration System** — Registration system storing submissions to Google Sheets via Apps Script, hosted on Cloudflare ([Live](https://wispy-hall-1254.gsmriti729.workers.dev))
-9. **FitCore — Gym Management System** — Team project built during my SATRI internship (Django, Django REST Framework, PostgreSQL) ([GitHub](https://github.com/bhesh8763/gym_management) · [Live](https://fitcore-gym-manage.vercel.app/))
+2. **ShopBizz — Fashion E-Commerce** — Django storefront for the Nepali market with cart, wishlist, coupons, Khalti and eSewa payment integration and a custom staff panel (Django, PostgreSQL, Bootstrap) ([GitHub](https://github.com/smritee04/shopbizz-ecommerce))
+3. **Annapurna Circuit Tourism Website** — Multi-page tourism site (HTML, CSS, responsive design)
+4. **Mitho Koseli — E-Commerce Platform** — Full e-commerce app with cart, payments, admin panel, normalized MySQL schema (PHP, MySQL, JavaScript)
+5. **To-Do List Web Application** — Django task manager with CRUD, ORM, SQLite, per-user auth
+6. **Weather Mobile Application** — Android app consuming the OpenWeather API (Java, Android Studio, REST API)
+7. **Job Tracker Web Application** — Django app tracking job applications with a Bootstrap dashboard
+8. **Task Management System** — Django app with role-based workflows (Admin / Supervisor / Intern)
+9. **Student Registration System** — Registration system storing submissions to Google Sheets via Apps Script, hosted on Cloudflare ([Live](https://wispy-hall-1254.gsmriti729.workers.dev))
+10. **FitCore — Gym Management System** — Team project built during my SATRI internship (Django, Django REST Framework, PostgreSQL) ([GitHub](https://github.com/bhesh8763/gym_management) · [Live](https://fitcore-gym-manage.vercel.app/))
 
 ## Project Structure
 ```
