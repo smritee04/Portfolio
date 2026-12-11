@@ -90,7 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Typing animation for the role line
   const typedText = document.getElementById("typed-text");
-  const words = ["Python / Django Developer", "Full-Stack Web Developer", "BIT Student"];
+  const words = ["Python / Django Developer", "Full-Stack Web Developer", "SEO Basics & Digital Content"];
   let wordIndex = 0, charIndex = 0, isDeleting = false;
 
   function typeEffect() {

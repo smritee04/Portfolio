@@ -1,8 +1,8 @@
 # Smriti Giri | Portfolio
 
-Personal portfolio website showcasing my projects, skills, certifications, and experience as a Python/Django and full-stack web developer.
+Personal portfolio website showcasing my projects, skills, internship experience, certifications and community involvement as a Python/Django and full-stack web developer. I am open to entry-level roles in web development and SEO/digital content.
 
-
+**Live site:** https://smritigiri.com.np/
 
 ## Technologies Used
 - HTML5
@@ -18,26 +18,42 @@ Personal portfolio website showcasing my projects, skills, certifications, and e
 - Typing animation for role titles
 - Scroll-triggered fade-in animations (IntersectionObserver)
 - Active-section highlighting in navigation while scrolling
-- Project showcase with tech-stack tags and GitHub/live links
+- Project showcase with screenshots, tech-stack tags and GitHub/live links
+- Experience section covering my SATRI internship, plus community involvement
 - Certifications & trainings section
-- Community & involvement section
 - Downloadable CV/resume
-- SEO optimized: meta tags, Open Graph, Twitter cards, JSON-LD structured data.
+- Working contact form (FormSubmit)
+
+## SEO
+- Page title, meta description and keywords
+- Canonical URL and `index, follow` robots tag
+- Open Graph and Twitter Card tags
+- JSON-LD structured data (Person schema)
+- `sitemap.xml` and `robots.txt`
+- Preloaded hero image and lazy-loaded project images
+
+## Experience
+- **Full-Stack Python/Django Intern**, Samarth Technical Research and Innovations Pvt. Ltd. (SATRI), Pokhara. 3 months, working with Python, Django, PostgreSQL and Django REST Framework.
 
 ## Projects Featured
-1. **Annapurna Circuit Tourism Website** — Multi-page tourism site (HTML, CSS, responsive design)
-2. **Mitho Koseli — E-Commerce Platform** — Full e-commerce app with cart, payments, admin panel, normalized MySQL schema (PHP, MySQL, JavaScript)
-3. **To-Do List Web Application** — Django task manager with CRUD, ORM, SQLite, per-user auth
-4. **Weather Mobile Application** — Android app consuming the OpenWeather API (Java, Android Studio, REST API)
-5. **Job Tracker Web Application** — Django app tracking job applications with a Bootstrap dashboard
-6. **Task Management System** — Django app with role-based workflows (Admin / Supervisor / Intern)
-7. **Student Registration System** — Registration system storing submissions to Google Sheets via Apps Script, hosted on Cloudflare (Live)
+1. **Student Performance Analysis & Risk Management System** (Final Year Project) — Academic decision-support system that analyses student performance data and flags students at academic risk (Python, Flask, SQLite, Scikit-learn, Pandas)
+2. **Annapurna Circuit Tourism Website** — Multi-page tourism site (HTML, CSS, responsive design)
+3. **Mitho Koseli — E-Commerce Platform** — Full e-commerce app with cart, payments, admin panel, normalized MySQL schema (PHP, MySQL, JavaScript)
+4. **To-Do List Web Application** — Django task manager with CRUD, ORM, SQLite, per-user auth
+5. **Weather Mobile Application** — Android app consuming the OpenWeather API (Java, Android Studio, REST API)
+6. **Job Tracker Web Application** — Django app tracking job applications with a Bootstrap dashboard
+7. **Task Management System** — Django app with role-based workflows (Admin / Supervisor / Intern)
+8. **Student Registration System** — Registration system storing submissions to Google Sheets via Apps Script, hosted on Cloudflare ([Live](https://wispy-hall-1254.gsmriti729.workers.dev))
+9. **FitCore — Gym Management System** — Team project built during my SATRI internship (Django, Django REST Framework, PostgreSQL) ([GitHub](https://github.com/bhesh8763/gym_management) · [Live](https://fitcore-gym-manage.vercel.app/))
 
 ## Project Structure
 ```
-smriti-portfolio/
+Portfolio/
 ├── index.html
 ├── resume.pdf
+├── robots.txt
+├── sitemap.xml
+├── CNAME
 └── assets/
     ├── css/
     │   └── style.css
@@ -53,9 +69,10 @@ smriti-portfolio/
 2. Open `index.html` directly in a browser, or serve it with a local dev server (e.g. VS Code's Live Server extension) for the best experience.
 
 ## Contact
+- Email: gsmriti729@gmail.com
 - GitHub: https://github.com/smritee04/
 - LinkedIn: https://www.linkedin.com/in/smriti-giri-21119235b/
-- Location: Nepal
+- Location: Pokhara, Nepal
 
 ## License
 
